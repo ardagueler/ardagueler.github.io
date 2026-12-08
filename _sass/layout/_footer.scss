@@ -5,7 +5,7 @@
 .page__footer {
   @include clearfix;
   background-color: #dbe9f6;
-  color: var(--global-text-color-light);
+  color: #1f2d3d;
 
   float: left;
   margin-left: 0;
@@ -28,15 +28,11 @@
 
   footer {
     @include clearfix;
-    margin-left: auto;
-    margin-right: auto;
+    margin-left: 0;
+    margin-right: 0;
     margin-top: 1em;
-    max-width: 100%;
+    max-width: none;
     padding: 0 1em 1em;
-
-    @include breakpoint($x-large) {
-      max-width: $x-large;
-    }
   }
 
   a {
@@ -52,11 +48,12 @@
   .fab,
   .far,
   .fal {
-    color: var(--global-text-color-light);
+    color: #1f2d3d;
   }
 }
 
 .page__footer-copyright {
+  text-align: left;
   font-family: $global-font-family;
   font-size: $type-size-7;
 }

@@ -25,3 +25,8 @@
   Site last updated {{ "now" | date: '%Y-%m-%d' }}
 </div>
 {% endcomment %}
+
+<div class="page__footer-copyright">
+  &copy; {{ site.time | date: '%Y' }} {{ site.author.name }}<br />
+  Last updated: {{ site.time | date: '%B %-d, %Y' }} &middot; <a href="{{ base_path }}/imprint/">Imprint</a>
+</div>
