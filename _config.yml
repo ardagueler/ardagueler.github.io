@@ -7,15 +7,14 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "de-DE"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+locale                   : "en-US"
+site_theme               : "default"
 title                    : "Arda Güler"
 title_separator          : "-"
 name                     : &name "Arda Güler"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://ardagueler.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
-                                                           # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
+description              : &description "Arda Güler is a doctoral researcher in Information Systems at Goethe University Frankfurt. His research focuses on digital platforms, consumer behavior, field experiments, causal inference, and causal machine learning."
+url                      : "https://ardagueler.github.io"
+baseurl                  : ""
 repository               : "ardagueler/ardagueler.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
@@ -29,7 +28,7 @@ author:
   bio              : "PhD Candidate in Information Systems"
   location         : "Frankfurt, Germany"
   employer         : "Goethe University Frankfurt"
-  uri              : # URL
+  uri              : "https://ardagueler.github.io/"
   email            : "gueler@wiwi.uni-frankfurt.de" 
 
   # Academic websites
@@ -147,14 +146,20 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Social media default site image
-og_description           :  # Social media default site image description
-# For specifying social profiles
-# - https://developers.google.com/structured-data/customize/social-profiles
+
+og_image                 : "arda_headshot.jpg"
+og_description           : "Arda Güler | Doctoral Researcher in Information Systems at Goethe University Frankfurt"
+
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : "Person"
+  name                   : "Arda Güler"
+  links:
+    - "https://scholar.google.de/citations?user=lfh7r94AAAAJ"
+    - "https://orcid.org/0009-0005-0626-3690"
+    - "https://www.researchgate.net/profile/Arda-Gueler-2"
+    - "https://www.linkedin.com/in/arda-güler-4473a41ba/"
+    - "https://github.com/ardagueler"
+    - "https://www.wiim.uni-frankfurt.de/en/team/arda-gueler/"
 
 
 # Analytics
