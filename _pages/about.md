@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "About Me"
+seo_title: "Arda Güler | Goethe University Frankfurt"
 excerpt: "Arda Güler is a doctoral researcher in Information Systems at Goethe University Frankfurt. His research focuses on digital platforms, consumer behavior, field experiments, causal inference, and causal machine learning."
 layout: home
 author_profile: false
